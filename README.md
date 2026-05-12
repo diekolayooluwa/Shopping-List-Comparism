@@ -1,2 +1,1 @@
-This Project is comapring Tim and Susan's shopping list at various shopping mart.
-It show how much they spend at various stores
+Developed an Excel-based shopping optimization analysis project using comparative pricing, weighted decision models, and cost evaluation techniques to identify the most cost-effective retail purchasing options. Applied spreadsheet functions, data visualization, and analytical reporting to support data-driven recommendations.
